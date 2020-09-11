@@ -1,1 +1,1 @@
-Welcome to the magic-powder wiki!
+このリポジトリはisucon用
